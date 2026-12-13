@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="#run-it"><img src="https://img.shields.io/badge/board-Nexys%20A7--100T-c8962a?style=for-the-badge&labelColor=0b1a33" alt=""></a>
-  <a href="#run-it"><img src="https://img.shields.io/badge/language-Verilog-2005%20%7C%202012-c8962a?style=for-the-badge&labelColor=0b1a33" alt=""></a>
+  <a href="#run-it"><img src="https://img.shields.io/badge/language-Verilog%202005%20%7C%202012-c8962a?style=for-the-badge&labelColor=0b1a33" alt=""></a>
   <a href="#chapters-1-to-3-free-code"><img src="https://img.shields.io/badge/free%20code-chapters%201--3-c8962a?style=for-the-badge&labelColor=0b1a33" alt=""></a>
   <a href="code-pack/khnum-code-pack-v1.zip"><img src="https://img.shields.io/badge/code%20pack-experiments%2028--100-c8962a?style=for-the-badge&labelColor=0b1a33" alt=""></a>
   <a href="#the-book"><img src="https://img.shields.io/badge/book-Amazon%20coming%20soon-c8962a?style=for-the-badge&labelColor=0b1a33" alt=""></a>
