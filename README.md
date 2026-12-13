@@ -1,37 +1,99 @@
-<p align="center"><img src="docs/banner.png" width="100%" alt="KHNUM"></p>
+<p align="center"><img src="assets/banner.svg" alt="KHNUM: 100 Experiments on the Nexys A7 in Verilog" width="100%"></p>
+
+<p align="center"><a href="https://github.com/mealycpp"><img src="assets/rscl.png" alt="RSCL seal" width="210"></a></p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/board-Nexys%20A7--100T-163a5f?style=for-the-badge">
-<img src="https://img.shields.io/badge/language-Verilog-d4a84b?style=for-the-badge">
-<img src="https://img.shields.io/badge/experiments-100-b4532a?style=for-the-badge">
-<img src="https://img.shields.io/badge/requirements-472%20traced-2f7d46?style=for-the-badge">
-<img src="https://img.shields.io/badge/simulation-iverilog%20%7C%20Vivado-555555?style=for-the-badge">
+  <a href="#run-it"><img src="https://img.shields.io/badge/board-Nexys%20A7--100T-c8962a?style=for-the-badge&labelColor=0b1a33" alt=""></a>
+  <a href="#run-it"><img src="https://img.shields.io/badge/language-Verilog-2005%20%7C%202012-c8962a?style=for-the-badge&labelColor=0b1a33" alt=""></a>
+  <a href="#chapters-1-to-3-free-code"><img src="https://img.shields.io/badge/free%20code-chapters%201--3-c8962a?style=for-the-badge&labelColor=0b1a33" alt=""></a>
+  <a href="code-pack/khnum-code-pack-v1.zip"><img src="https://img.shields.io/badge/code%20pack-experiments%2028--100-c8962a?style=for-the-badge&labelColor=0b1a33" alt=""></a>
+  <a href="#the-book"><img src="https://img.shields.io/badge/book-Amazon%20coming%20soon-c8962a?style=for-the-badge&labelColor=0b1a33" alt=""></a>
 </p>
 
-<p align="center"><img src="docs/promo.gif" width="800" alt="KHNUM in one minute"></p>
+<p align="center"><img src="assets/stats.svg" alt="100 experiments, 13 chapters, 472 traced requirements, 100 clean Vivado builds, 3 gates per design" width="100%"></p>
 
-**One board, one satellite, one hundred steps.** Every experiment in *KHNUM: 100 Experiments on the Nexys A7 in Verilog* by
-Prof. Mohamed El-Hadedy builds a piece of **NUT-1**, a small satellite avionics box on the Digilent Nexys A7-100T: from a switch and an
-LED in Chapter 1 to a flight computer in Chapter 13, with its own 8-bit processor, Ethernet, DDR2 memory with EDAC and a watchdog.
+<p align="center"><b>One board, one satellite, one hundred steps. From a switch and an LED to a flight computer, every design traced from requirement to proof.</b></p>
 
-Every experiment comes with numbered requirements, a testbench that checks each requirement by its ID, a verification
-matrix, and three gates: simulation in two Verilog modes, a clean Vivado build, and a board check.
-This repository holds the **code**. The **book** holds the explanation: the theory, the block architecture, where each
-circuit is used in real systems, the requirements, the verification results and what the board should show.
+<img src="assets/divider.svg" alt="" width="100%">
+
+## The book
+
+<table><tr><td width="38%"><img src="assets/cover.png" alt="KHNUM cover" width="100%"></td><td>
+
+**KHNUM: 100 Experiments on the Nexys A7 in Verilog**<br>by Prof. Mohamed El-Hadedy
+
+Every experiment builds a piece of **NUT-1**, a small satellite avionics box on the Digilent Nexys A7-100T. It ends with a flight computer: an 8-bit processor of our own running a flight program, telemetry over UART and Ethernet, ARP and ping answered in hardware, DDR2 memory protected by SECDED with a scrubber, and a watchdog.
+
+Each experiment gives the idea, where the circuit is used in real systems, its block diagram, numbered requirements, the testbench results, a verification matrix and what the board should show.
+
+This repository holds the **code**; the **book** holds the explanation.
+
+<img src="https://img.shields.io/badge/Amazon-coming%20soon-c8962a?style=for-the-badge&labelColor=0b1a33" alt="Amazon: coming soon">
+
+</td></tr></table>
+
+<img src="assets/divider.svg" alt="" width="100%">
+
+## Watch it first
+
+<p align="center"><img src="assets/cover.gif" alt="KHNUM promo" width="90%"></p>
+
+## Flip through the book
+
+<p align="center"><img src="assets/flip.gif" alt="Pages from the book" width="70%"></p>
+
+- **Chapter 0, the method:** the design flow, how to read Vivado's reports (DRC, timing slack), requirements and how the testbenches check them, and the three gates.
+- **Every experiment:** the idea, where it is used, the circuit, the requirements, the testbench results, the board steps and the lesson.
+- **599 pages, one book.** The full code lives here.
+
+<img src="assets/divider.svg" alt="" width="100%">
+
+## Thirteen chapters
+
+<p align="center"><img src="assets/chapters.gif" alt="The chapter openings" width="70%"></p>
+
+| Chapter | Theme | Experiments | Code |
+|---|---|---|---|
+| **01** | Ground support panel | 1–12 | free, below |
+| **02** | Telemetry display | 13–18 | free, below |
+| **03** | Mission clock | 19–27 | free, below |
+| **04** | Clocks, resets and discretes | 28–35 | code pack |
+| **05** | Mode logic | 36–46 | code pack |
+| **06** | Power and thermal | 47–54 | code pack |
+| **07** | Data integrity | 55–62 | code pack |
+| **08** | Ground link | 63–70 | code pack |
+| **09** | Ground station screen | 71–76 | code pack |
+| **10** | Sensors | 77–82 | code pack |
+| **11** | Alarms and buses | 83–88 | code pack |
+| **12** | Keyboard and storage | 89–94 | code pack |
+| **13** | Flight computer | 95–100 | code pack |
+
+<img src="assets/divider.svg" alt="" width="100%">
+
+## What every experiment looks like
+
+<table><tr>
+<td width="50%"><img src="assets/cpu.png" alt="Block diagram" width="100%"><br><sub><b>The circuit.</b> The NUT-8 processor (experiment 95).</sub></td>
+<td width="50%"><img src="assets/verify.png" alt="Verification results" width="100%"><br><sub><b>The proof.</b> Every requirement checked by its ID (experiment 75).</sub></td>
+</tr><tr>
+<td><img src="assets/groundtrack.png" alt="Ground track" width="100%"><br><sub><b>The ground station.</b> The orbit ground track on VGA (experiment 75).</sub></td>
+<td><img src="assets/board.png" alt="Nexys A7 board" width="100%"><br><sub><b>The board.</b> Every design built in Vivado for the Nexys A7-100T.</sub></td>
+</tr></table>
+
+<img src="assets/divider.svg" alt="" width="100%">
 
 ## Run it
 
 ```
-sh tools/sim.sh exp/12_tlm_pack       # simulate an experiment in Icarus Verilog (both Verilog modes)
+sh tools/sim.sh exp/12_tlm_pack       # simulate in Icarus Verilog, both Verilog modes
 vivado -mode batch -source tools/build.tcl -tclargs exp/12_tlm_pack tlm_pack_top out/12_tlm_pack
 ```
 
-Each experiment folder has `rtl/` (the design), `tb/` (the testbench and board-part models), `xdc/` (the pins),
-`docs/` (the circuit) and a README.
+Each experiment folder has `rtl/` (the design), `tb/` (the testbench and board-part models), `xdc/` (the pins), `docs/` (the circuit) and a README.
 
-The full verification matrix, all 472 requirements with their checks and failures, is in [docs/verification-matrix.pdf](docs/verification-matrix.pdf).
+<img src="assets/divider.svg" alt="" width="100%">
 
-## Chapters 1 to 3: free, in this repository
+## Chapters 1 to 3: free code
 
 <img src="docs/ch01.png" width="100%">
 
@@ -75,17 +137,20 @@ The full verification matrix, all 472 requirements with their checks and failure
 | **26** | [Spacecraft clock HH.MM.SS with set buttons](exp/26_sc_clock) | <img src="exp/26_sc_clock/docs/circuit.png" width="260"> |
 | **27** | [Countdown to the burn, with an audible T-0](exp/27_countdown) | <img src="exp/27_countdown/docs/circuit.png" width="260"> |
 
+<img src="assets/divider.svg" alt="" width="100%">
+
+## Chapters 4 to 13: the code pack
+
 <img src="docs/pack.png" width="100%">
 
-Experiments 28 to 100 are in the **KHNUM code pack**, [`code-pack/khnum-code-pack-v1.zip`](code-pack/khnum-code-pack-v1.zip) in this repository (also on the [Releases](../../releases) page).
-It is encrypted with AES-256; **the password is printed on the last page of the book.** Open it with
-[7-Zip](https://www.7-zip.org) on Windows, Keka or `7z` on macOS, or `7z x` on Linux (the zip tool built into Windows
-cannot open AES-encrypted archives).
+Experiments 28 to 100 are in [`code-pack/khnum-code-pack-v1.zip`](code-pack/khnum-code-pack-v1.zip). It is encrypted with AES-256; **the password is printed on the last page of the book.** Open it with [7-Zip](https://www.7-zip.org) on Windows, Keka on macOS, or `7z x` on Linux (the zip tool built into Windows cannot open AES archives).
 
 <p align="center">
 <img src="docs/peek_95.png" width="32%"> <img src="docs/peek_75.png" width="32%"> <img src="docs/peek_98.png" width="32%"><br>
 <sub>From the code pack: the NUT-8 processor (95), the orbit ground track on VGA (75), Ethernet ARP and ping (98)</sub>
 </p>
+
+<details><summary><b>All 73 experiments in the code pack</b></summary>
 
 | # | Experiment |
 |---|---|
@@ -163,5 +228,48 @@ cannot open AES-encrypted archives).
 | 99 | Mass memory: DDR2 with EDAC |
 | 100 | NUT-1's flight computer |
 
----
-Copyright 2026 Mohamed El-Hadedy. All rights reserved. See [LICENSE](LICENSE).
+</details>
+
+The full verification matrix, all 472 requirements with their checks and failures, is in [docs/verification-matrix.pdf](docs/verification-matrix.pdf).
+
+<img src="assets/divider.svg" alt="" width="100%">
+
+## Acknowledgments
+
+The Reconfigurable Space Computing Lab (RSCL@CPP) gratefully acknowledges the support of its sponsors.
+
+<p align="center">
+  <img src="assets/sponsors.png" alt="Sponsors: AFRL, Agreement FA8650-24-2-2403; U.S. DoD, Award W911NF-24-1-0265; U.S. Navy NEEC, Grant N00174-23-1-0002; ONR SFRP, Summer Faculty Research Program" width="100%">
+</p>
+
+| Sponsor | Award |
+|---|---|
+| Air Force Research Laboratory (AFRL) | Agreement FA8650-24-2-2403 |
+| U.S. Department of Defense (DoD) | Award W911NF-24-1-0265 |
+| U.S. Navy, Naval Engineering Education Center (NEEC) | Grant N00174-23-1-0002 |
+| Office of Naval Research (ONR) | Summer Faculty Research Program (SFRP) |
+
+<img src="assets/divider.svg" alt="" width="100%">
+
+<p align="center">
+  <img src="assets/cover.png" alt="KHNUM cover" width="230">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/mealycpp"><img src="assets/rscl.png" alt="RSCL seal" width="230"></a>
+</p>
+
+<p align="center">
+<b>Prof. Mohamed El-Hadedy</b><br>
+Department of Electrical and Computer Engineering, California State Polytechnic University, Pomona<br>
+Director, Reconfigurable Space Computing Lab (RSCL@CPP)<br>
+<a href="https://github.com/mealycpp">github.com/mealycpp</a>
+</p>
+
+<img src="assets/divider.svg" alt="" width="100%">
+
+## License
+
+**© 2026 Mohamed El-Hadedy. All rights reserved.** This is not an open-source project.
+
+You may download the code and use it for your own personal study alongside the book, and you may share the link to this page. You may **not** redistribute or re-host it, modify and republish it, sell it, share the code-pack password, or use it in a course, textbook, product or for training machine-learning models without written permission from the author. See [LICENSE](LICENSE) for the full terms.
+
+Permission requests: mealy@cpp.edu
