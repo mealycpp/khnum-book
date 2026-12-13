@@ -75,7 +75,7 @@ Each experiment folder has `rtl/` (the design), `tb/` (the testbench and board-p
 
 <img src="docs/pack.png" width="100%">
 
-Experiments 28 to 100 are in the **KHNUM code pack**, `khnum-code-pack-v1.zip` on the [Releases](../../releases) page.
+Experiments 28 to 100 are in the **KHNUM code pack**, [`code-pack/khnum-code-pack-v1.zip`](code-pack/khnum-code-pack-v1.zip) in this repository (also on the [Releases](../../releases) page).
 It is encrypted with AES-256; **the password is printed on the last page of the book.** Open it with
 [7-Zip](https://www.7-zip.org) on Windows, Keka or `7z` on macOS, or `7z x` on Linux (the zip tool built into Windows
 cannot open AES-encrypted archives).
