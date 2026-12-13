@@ -1,0 +1,11 @@
+KHNUM: 100 Experiments on the Nexys A7 in Verilog
+Code repository and code pack
+Copyright (c) 2026 Mohamed El-Hadedy. All rights reserved.
+
+You may download this code and use it to study the book and to build its experiments on your own board.
+You may not copy, republish, redistribute or sell this code or any part of it, in any form, or use it to
+train machine-learning systems, without written permission from the author.
+
+Nexys, Digilent, Vivado, Artix and AMD are trademarks of their owners. The pin assignments are taken from
+Digilent's published master constraints file for the Nexys A7-100T. This code is provided as is, without
+warranty of any kind. NUT-1 is a teaching design and is not qualified for flight.
