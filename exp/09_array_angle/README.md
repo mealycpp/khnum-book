@@ -4,6 +4,10 @@ Decode the 4-bit Gray code from the solar array's shaft encoder into a position,
 
 Explained step by step, with its requirements, block diagram, verification matrix and board steps, in **KHNUM: 100 Experiments on the Nexys A7 in Verilog** by Prof. Mohamed El-Hadedy, Experiment 09.
 
+## The circuit
+
+![The circuit](docs/circuit.png)
+
 ## Files
 
 - `rtl/`: the design; the top module is `array_angle_top`

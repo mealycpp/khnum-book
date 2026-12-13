@@ -4,6 +4,10 @@ Scroll NUT-1's beacon message, its callsign and mode, across the eight digits, w
 
 Explained step by step, with its requirements, block diagram, verification matrix and board steps, in **KHNUM: 100 Experiments on the Nexys A7 in Verilog** by Prof. Mohamed El-Hadedy, Experiment 18.
 
+## The circuit
+
+![The circuit](docs/circuit.png)
+
 ## Files
 
 - `rtl/`: the design; the top module is `beacon_top`

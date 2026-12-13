@@ -4,6 +4,10 @@ Drive all eight digits by time multiplexing: the 16-bit command word in hex on t
 
 Explained step by step, with its requirements, block diagram, verification matrix and board steps, in **KHNUM: 100 Experiments on the Nexys A7 in Verilog** by Prof. Mohamed El-Hadedy, Experiment 15.
 
+## The circuit
+
+![The circuit](docs/circuit.png)
+
 ## Files
 
 - `rtl/`: the design; the top module is `cmd_word_top`

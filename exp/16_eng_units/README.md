@@ -4,6 +4,10 @@ Show a raw 10-bit sensor count twice: in hex on the left, as the telemetry packe
 
 Explained step by step, with its requirements, block diagram, verification matrix and board steps, in **KHNUM: 100 Experiments on the Nexys A7 in Verilog** by Prof. Mohamed El-Hadedy, Experiment 16.
 
+## The circuit
+
+![The circuit](docs/circuit.png)
+
 ## Files
 
 - `rtl/`: the design; the top module is `eng_units_top`

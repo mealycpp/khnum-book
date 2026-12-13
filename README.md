@@ -1,67 +1,89 @@
-<p align="center"><img src="docs/cover.png" width="300" alt="KHNUM cover"></p>
+<p align="center"><img src="docs/banner.png" width="100%" alt="KHNUM"></p>
 
-# KHNUM: 100 Experiments on the Nexys A7 in Verilog
+<p align="center">
+<img src="https://img.shields.io/badge/board-Nexys%20A7--100T-163a5f?style=for-the-badge">
+<img src="https://img.shields.io/badge/language-Verilog-d4a84b?style=for-the-badge">
+<img src="https://img.shields.io/badge/experiments-100-b4532a?style=for-the-badge">
+<img src="https://img.shields.io/badge/requirements-472%20traced-2f7d46?style=for-the-badge">
+<img src="https://img.shields.io/badge/simulation-iverilog%20%7C%20Vivado-555555?style=for-the-badge">
+</p>
 
-**by Prof. Mohamed El-Hadedy, Reconfigurable Space Computing Lab, Cal Poly Pomona**
+<p align="center"><img src="docs/promo.gif" width="800" alt="KHNUM in one minute"></p>
 
-One board, one satellite, one hundred steps. Every experiment in the book builds a piece of NUT-1, a small satellite
-avionics box on the Digilent Nexys A7-100T: from a switch and an LED in Chapter 1 to a flight computer in Chapter 13,
-with its own 8-bit processor, Ethernet, DDR2 memory with EDAC and a watchdog.
+**One board, one satellite, one hundred steps.** Every experiment in *KHNUM: 100 Experiments on the Nexys A7 in Verilog* by
+Prof. Mohamed El-Hadedy builds a piece of **NUT-1**, a small satellite avionics box on the Digilent Nexys A7-100T: from a switch and an
+LED in Chapter 1 to a flight computer in Chapter 13, with its own 8-bit processor, Ethernet, DDR2 memory with EDAC and a watchdog.
 
 Every experiment comes with numbered requirements, a testbench that checks each requirement by its ID, a verification
 matrix, and three gates: simulation in two Verilog modes, a clean Vivado build, and a board check.
+This repository holds the **code**. The **book** holds the explanation: the theory, the block architecture, where each
+circuit is used in real systems, the requirements, the verification results and what the board should show.
 
-This repository holds the code. The book holds the explanation: the theory, the block architecture, where each circuit
-is used in real systems, the requirements, the verification results and what the board should show.
-
-## The code
-
-- **Chapters 1 to 3 (experiments 01 to 27)** are here, free, in `exp/`.
-- **Chapters 4 to 13 (experiments 28 to 100)** are in the **KHNUM code pack**, `khnum-code-pack-v1.zip` on the
-  [Releases](../../releases) page. It is encrypted with AES-256; the password is printed on the last page of the book.
-  Open it with [7-Zip](https://www.7-zip.org) on Windows, Keka or `7z` on macOS, or `7z x` on Linux. The zip tool built
-  into Windows cannot open AES-encrypted archives.
-
-Each experiment folder has `rtl/` (the design), `tb/` (the testbench and board-part models), `xdc/` (the pins) and a README.
+## Run it
 
 ```
-sh tools/sim.sh exp/12_tlm_pack       # simulate an experiment in Icarus Verilog
+sh tools/sim.sh exp/12_tlm_pack       # simulate an experiment in Icarus Verilog (both Verilog modes)
 vivado -mode batch -source tools/build.tcl -tclargs exp/12_tlm_pack tlm_pack_top out/12_tlm_pack
 ```
 
-## Experiments in this repository
+Each experiment folder has `rtl/` (the design), `tb/` (the testbench and board-part models), `xdc/` (the pins),
+`docs/` (the circuit) and a README.
 
-| # | Experiment |
-|---|---|
-| 01 | [First light: the discrete monitor](exp/01_discrete_monitor) |
-| 02 | [Dual-channel discretes: confirm, either, miscompare](exp/02_dual_channel) |
-| 03 | [Interlock logic on two arm switches](exp/03_interlock) |
-| 04 | [Subsystem power select: a decoder from gates](exp/04_power_select) |
-| 05 | [Fault annunciator: the priority encoder](exp/05_fault_priority) |
-| 06 | [Redundant sun-sensor select: one mux, three designs](exp/06_sensor_select) |
-| 07 | [Limit checker: is the reading in range?](exp/07_limit_check) |
-| 08 | [Parity on a command byte](exp/08_cmd_parity) |
-| 09 | [Solar array angle from a Gray-coded encoder](exp/09_array_angle) |
-| 10 | [Checksum adder: a ripple-carry chain](exp/10_checksum) |
-| 11 | [Signed delta-V: add, subtract and overflow](exp/11_delta_v) |
-| 12 | [Packing telemetry fields: shifts and rotates](exp/12_tlm_pack) |
-| 13 | [One telemetry digit in hex](exp/13_tlm_digit) |
-| 14 | [Status flags: blank, stale, invalid and lamp test](exp/14_status_flags) |
-| 15 | [A command word and its complement on eight digits](exp/15_cmd_word) |
-| 16 | [Engineering units in decimal: double dabble](exp/16_eng_units) |
-| 17 | [Power budget: balance and eclipse energy](exp/17_power_budget) |
-| 18 | [Beacon: nUt-1 scrolls its callsign](exp/18_beacon) |
-| 19 | [Mission time base: the tick generator](exp/19_time_base) |
-| 20 | [Thruster pulse counter: up, down, load, saturate](exp/20_pulse_count) |
-| 21 | [Mission elapsed time: mod-N counters in a chain](exp/21_met) |
-| 22 | [Power-up sequencer: ring and Johnson counters](exp/22_sequencer) |
-| 23 | [An event counter that is safe to read: Gray code](exp/23_gray_events) |
-| 24 | [Housekeeping counter panel: arrays of instances](exp/24_hk_panel) |
-| 25 | [Packet sequence count to 99,999,999](exp/25_seq_count) |
-| 26 | [Spacecraft clock HH.MM.SS with set buttons](exp/26_sc_clock) |
-| 27 | [Countdown to the burn, with an audible T-0](exp/27_countdown) |
+## Chapters 1 to 3: free, in this repository
 
-## Experiments in the code pack
+<img src="docs/ch01.png" width="100%">
+
+| # | Experiment | The circuit |
+|---|---|---|
+| **01** | [First light: the discrete monitor](exp/01_discrete_monitor) | <img src="exp/01_discrete_monitor/docs/circuit.png" width="260"> |
+| **02** | [Dual-channel discretes: confirm, either, miscompare](exp/02_dual_channel) | <img src="exp/02_dual_channel/docs/circuit.png" width="260"> |
+| **03** | [Interlock logic on two arm switches](exp/03_interlock) | <img src="exp/03_interlock/docs/circuit.png" width="260"> |
+| **04** | [Subsystem power select: a decoder from gates](exp/04_power_select) | <img src="exp/04_power_select/docs/circuit.png" width="260"> |
+| **05** | [Fault annunciator: the priority encoder](exp/05_fault_priority) | <img src="exp/05_fault_priority/docs/circuit.png" width="260"> |
+| **06** | [Redundant sun-sensor select: one mux, three designs](exp/06_sensor_select) | <img src="exp/06_sensor_select/docs/circuit.png" width="260"> |
+| **07** | [Limit checker: is the reading in range?](exp/07_limit_check) | <img src="exp/07_limit_check/docs/circuit.png" width="260"> |
+| **08** | [Parity on a command byte](exp/08_cmd_parity) | <img src="exp/08_cmd_parity/docs/circuit.png" width="260"> |
+| **09** | [Solar array angle from a Gray-coded encoder](exp/09_array_angle) | <img src="exp/09_array_angle/docs/circuit.png" width="260"> |
+| **10** | [Checksum adder: a ripple-carry chain](exp/10_checksum) | <img src="exp/10_checksum/docs/circuit.png" width="260"> |
+| **11** | [Signed delta-V: add, subtract and overflow](exp/11_delta_v) | <img src="exp/11_delta_v/docs/circuit.png" width="260"> |
+| **12** | [Packing telemetry fields: shifts and rotates](exp/12_tlm_pack) | <img src="exp/12_tlm_pack/docs/circuit.png" width="260"> |
+
+<img src="docs/ch02.png" width="100%">
+
+| # | Experiment | The circuit |
+|---|---|---|
+| **13** | [One telemetry digit in hex](exp/13_tlm_digit) | <img src="exp/13_tlm_digit/docs/circuit.png" width="260"> |
+| **14** | [Status flags: blank, stale, invalid and lamp test](exp/14_status_flags) | <img src="exp/14_status_flags/docs/circuit.png" width="260"> |
+| **15** | [A command word and its complement on eight digits](exp/15_cmd_word) | <img src="exp/15_cmd_word/docs/circuit.png" width="260"> |
+| **16** | [Engineering units in decimal: double dabble](exp/16_eng_units) | <img src="exp/16_eng_units/docs/circuit.png" width="260"> |
+| **17** | [Power budget: balance and eclipse energy](exp/17_power_budget) | <img src="exp/17_power_budget/docs/circuit.png" width="260"> |
+| **18** | [Beacon: nUt-1 scrolls its callsign](exp/18_beacon) | <img src="exp/18_beacon/docs/circuit.png" width="260"> |
+
+<img src="docs/ch03.png" width="100%">
+
+| # | Experiment | The circuit |
+|---|---|---|
+| **19** | [Mission time base: the tick generator](exp/19_time_base) | <img src="exp/19_time_base/docs/circuit.png" width="260"> |
+| **20** | [Thruster pulse counter: up, down, load, saturate](exp/20_pulse_count) | <img src="exp/20_pulse_count/docs/circuit.png" width="260"> |
+| **21** | [Mission elapsed time: mod-N counters in a chain](exp/21_met) | <img src="exp/21_met/docs/circuit.png" width="260"> |
+| **22** | [Power-up sequencer: ring and Johnson counters](exp/22_sequencer) | <img src="exp/22_sequencer/docs/circuit.png" width="260"> |
+| **23** | [An event counter that is safe to read: Gray code](exp/23_gray_events) | <img src="exp/23_gray_events/docs/circuit.png" width="260"> |
+| **24** | [Housekeeping counter panel: arrays of instances](exp/24_hk_panel) | <img src="exp/24_hk_panel/docs/circuit.png" width="260"> |
+| **25** | [Packet sequence count to 99,999,999](exp/25_seq_count) | <img src="exp/25_seq_count/docs/circuit.png" width="260"> |
+| **26** | [Spacecraft clock HH.MM.SS with set buttons](exp/26_sc_clock) | <img src="exp/26_sc_clock/docs/circuit.png" width="260"> |
+| **27** | [Countdown to the burn, with an audible T-0](exp/27_countdown) | <img src="exp/27_countdown/docs/circuit.png" width="260"> |
+
+<img src="docs/pack.png" width="100%">
+
+Experiments 28 to 100 are in the **KHNUM code pack**, `khnum-code-pack-v1.zip` on the [Releases](../../releases) page.
+It is encrypted with AES-256; **the password is printed on the last page of the book.** Open it with
+[7-Zip](https://www.7-zip.org) on Windows, Keka or `7z` on macOS, or `7z x` on Linux (the zip tool built into Windows
+cannot open AES-encrypted archives).
+
+<p align="center">
+<img src="docs/peek_95.png" width="32%"> <img src="docs/peek_75.png" width="32%"> <img src="docs/peek_98.png" width="32%"><br>
+<sub>From the code pack: the NUT-8 processor (95), the orbit ground track on VGA (75), Ethernet ARP and ping (98)</sub>
+</p>
 
 | # | Experiment |
 |---|---|

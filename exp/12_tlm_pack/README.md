@@ -4,6 +4,10 @@ Move a telemetry field into place with left and right shifts, and rotate a byte 
 
 Explained step by step, with its requirements, block diagram, verification matrix and board steps, in **KHNUM: 100 Experiments on the Nexys A7 in Verilog** by Prof. Mohamed El-Hadedy, Experiment 12.
 
+## The circuit
+
+![The circuit](docs/circuit.png)
+
 ## Files
 
 - `rtl/`: the design; the top module is `tlm_pack_top`

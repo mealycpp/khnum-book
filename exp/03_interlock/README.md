@@ -4,6 +4,10 @@ Build NUT-1's firing interlock lamps from Verilog's gate primitives: SAFE, FIRE 
 
 Explained step by step, with its requirements, block diagram, verification matrix and board steps, in **KHNUM: 100 Experiments on the Nexys A7 in Verilog** by Prof. Mohamed El-Hadedy, Experiment 03.
 
+## The circuit
+
+![The circuit](docs/circuit.png)
+
 ## Files
 
 - `rtl/`: the design; the top module is `interlock_top`

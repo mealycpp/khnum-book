@@ -4,6 +4,10 @@ Keep NUT-1's 24-hour spacecraft clock, HH.MM.SS, and set its hours and minutes w
 
 Explained step by step, with its requirements, block diagram, verification matrix and board steps, in **KHNUM: 100 Experiments on the Nexys A7 in Verilog** by Prof. Mohamed El-Hadedy, Experiment 26.
 
+## The circuit
+
+![The circuit](docs/circuit.png)
+
 ## Files
 
 - `rtl/`: the design; the top module is `sc_clock_top`
