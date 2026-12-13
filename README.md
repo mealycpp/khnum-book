@@ -29,6 +29,8 @@ vivado -mode batch -source tools/build.tcl -tclargs exp/12_tlm_pack tlm_pack_top
 Each experiment folder has `rtl/` (the design), `tb/` (the testbench and board-part models), `xdc/` (the pins),
 `docs/` (the circuit) and a README.
 
+The full verification matrix, all 472 requirements with their checks and failures, is in [docs/verification-matrix.pdf](docs/verification-matrix.pdf).
+
 ## Chapters 1 to 3: free, in this repository
 
 <img src="docs/ch01.png" width="100%">
